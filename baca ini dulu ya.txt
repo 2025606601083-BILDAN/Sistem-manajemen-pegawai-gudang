@@ -1,0 +1,18 @@
+ 
+BUAT DATABASE DI MY SQL DENGAN NAMA= gudang_pegawai_app
+
+DAN BUAT NAMA FILE NYA SAMAKAN JUGA YA=
+gudang_pegawai_app. jgn sampai salah nanti css nya gk terpanggil 
+
+
+daftar user: ada 3 kategori superadmin, admin, pegawai biasa
+
+1. superadmin punya fitur lengkap ya(rekap absen dan barang, tambah user,kaitkan akun user, tambah barang, pencatatan transaksi dll)
+2. klo admin kurang lebih sama namun tidak selengkap superadmin
+3. pegawai biasa hanya bisa absen 
+
+daftar username: kel2superadmin/pw:terbaik(superadmin)
+pegawai1/pw: terbaik (akunpegawai biasa)
+admin/pw: terbaik(akun admin)
+
+klo bingung tanya aja 

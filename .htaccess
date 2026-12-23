@@ -1,0 +1,9 @@
+Options -Indexes
+RewriteEngine On
+
+# Redirect ke login jika belum login (handled by PHP)
+# Lindungi folder config
+<FilesMatch "^(database|session)\.php$">
+  Order Allow,Deny
+  Deny from all
+</FilesMatch>
